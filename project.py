@@ -1,0 +1,10 @@
+import cv2
+image = cv2.imread("R.jpeg")
+resized_image = cv2.resize(image, (200, 200))
+resized_image2 = cv2.resize(image, (400, 400))
+resized_image3 = cv2.resize(image, (600, 600))
+cv2.imshow("Resized Image", resized_image)
+cv2.imshow("Resized Image 2", resized_image2)
+cv2.imshow("Resized Image 3", resized_image3)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
